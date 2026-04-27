@@ -1,0 +1,36 @@
+2026-04-10 11:54:10,133 - LoginValidationTest.TestAssertions - INFO - _log:193 - ============================================================
+2026-04-10 11:54:10,133 - LoginValidationTest.TestAssertions - INFO - _log:193 - STARTING TEST SETUP
+2026-04-10 11:54:10,133 - LoginValidationTest.TestAssertions - INFO - _log:193 - ============================================================
+2026-04-10 11:54:10,133 - LoginValidationTest.SoftAssert - INFO - __init__:70 - SoftAssert instance initialized
+2026-04-10 11:54:21,282 - LoginValidationTest.TestAssertions - INFO - _log:193 - ChromeDriver service created successfully
+2026-04-10 11:54:24,446 - LoginValidationTest.TestAssertions - INFO - _log:193 - Browser launched and login page opened
+2026-04-10 11:54:29,229 - LoginValidationTest.TestAssertions - INFO - _log:193 - Page title retrieved: Login
+2026-04-10 11:54:34,235 - LoginValidationTest.TestAssertions - INFO - _log:193 - Test setup completed successfully
+2026-04-10 11:54:34,236 - LoginValidationTest.TestAssertions - INFO - _log:193 - ============================================================
+2026-04-10 11:54:34,236 - LoginValidationTest.TestAssertions - INFO - _log:193 - STARTING TEST EXECUTION
+2026-04-10 11:54:34,236 - LoginValidationTest.TestAssertions - INFO - _log:193 - ============================================================
+2026-04-10 11:54:34,245 - LoginValidationTest.SoftAssert - INFO - soft_assert_equal:78 - Soft Assert PASSED - Page title validation
+2026-04-10 11:54:34,284 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:91 - Soft Assert PASSED - Login button visibility check
+2026-04-10 11:54:34,358 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:91 - Soft Assert PASSED - Login button visibility check
+2026-04-10 11:54:34,388 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:91 - Soft Assert PASSED - Username field visibility check
+2026-04-10 11:54:34,392 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:91 - Soft Assert PASSED - Password field visibility check
+2026-04-10 11:54:34,646 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:91 - Soft Assert PASSED - Login button visibility check
+2026-04-10 11:54:40,723 - LoginValidationTest.TestAssertions - INFO - _log:193 - Current URL after login attempt: https://recruiterflow.com/login
+2026-04-10 11:54:41,311 - LoginValidationTest.TestAssertions - INFO - _safe_click:190 - Proceed button clicked successfully
+2026-04-10 11:54:51,317 - LoginValidationTest.TestAssertions - INFO - _log:193 - Login process completed successfully
+2026-04-10 11:55:01,325 - LoginValidationTest.TestAssertions - INFO - _log:193 - Generating JPR and GSR reports
+2026-04-10 11:55:01,377 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:91 - Soft Assert PASSED - Candidate navbar visibility check
+2026-04-10 11:55:24,451 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:91 - Soft Assert PASSED - Job action dropdown visibility check
+2026-04-10 11:55:24,522 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:91 - Soft Assert PASSED - Generate Search Summary visibility check
+2026-04-10 11:55:30,206 - LoginValidationTest.TestAssertions - INFO - _safe_click:190 - Generate summary clicked successfully
+2026-04-10 11:55:35,850 - LoginValidationTest.TestAssertions - INFO - _safe_click:190 - Export to PDF clicked successfully
+2026-04-10 11:55:38,022 - LoginValidationTest.TestAssertions - INFO - _safe_click:190 - Export confirmation clicked successfully
+2026-04-10 11:55:58,911 - LoginValidationTest.TestAssertions - INFO - _safe_click:190 - Summary back clicked successfully
+2026-04-10 11:56:03,519 - LoginValidationTest.TestAssertions - INFO - _safe_click:190 - Summary back clicked successfully
+2026-04-10 11:56:07,562 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:91 - Soft Assert PASSED - Job action dropdown visibility check
+2026-04-10 11:56:09,648 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:91 - Soft Assert PASSED - Search     Progress Report visibility check
+2026-04-10 11:56:15,365 - LoginValidationTest.TestAssertions - INFO - _safe_click:190 - Generate report clicked successfully
+2026-04-10 11:56:21,079 - LoginValidationTest.TestAssertions - INFO - _safe_click:190 - Export to PDF clicked successfully
+2026-04-10 11:56:26,740 - LoginValidationTest.TestAssertions - INFO - _safe_click:190 - Export confirmation clicked successfully
+2026-04-10 11:56:46,745 - LoginValidationTest.TestAssertions - INFO - _log:193 - Closing browser
+2026-04-10 11:56:47,011 - LoginValidationTest.TestAssertions - INFO - _log:193 - Browser closed successfully

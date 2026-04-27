@@ -1,0 +1,44 @@
+2026-02-25 15:06:55,736 - LoginValidationTest.TestAssertions - INFO - setUp:158 - ============================================================
+2026-02-25 15:06:55,736 - LoginValidationTest.TestAssertions - INFO - setUp:159 - STARTING TEST SETUP
+2026-02-25 15:06:55,736 - LoginValidationTest.TestAssertions - INFO - setUp:160 - ============================================================
+2026-02-25 15:06:55,736 - LoginValidationTest.TestAssertions - INFO - setUp:163 - Initializing SoftAssert instance
+2026-02-25 15:06:55,736 - LoginValidationTest.SoftAssert - INFO - __init__:71 - SoftAssert instance initialized
+2026-02-25 15:06:55,736 - LoginValidationTest.TestAssertions - INFO - setUp:167 - Setting up Chrome WebDriver with options
+2026-02-25 15:06:57,005 - LoginValidationTest.TestAssertions - INFO - setUp:178 - ChromeDriver service created successfully
+2026-02-25 15:06:59,104 - LoginValidationTest.TestAssertions - INFO - setUp:181 - Chrome WebDriver initialized successfully
+2026-02-25 15:06:59,104 - LoginValidationTest.TestAssertions - INFO - setUp:183 - Navigating to login page: https://recruiterflow.com/login
+2026-02-25 15:07:04,337 - LoginValidationTest.TestAssertions - INFO - setUp:188 - Browser window maximized
+2026-02-25 15:07:04,338 - LoginValidationTest.TestAssertions - INFO - setUp:191 - WebDriverWait initialized with 20 second timeout
+2026-02-25 15:07:04,343 - LoginValidationTest.TestAssertions - INFO - setUp:196 - Page title retrieved: Login
+2026-02-25 15:07:04,343 - LoginValidationTest.TestAssertions - INFO - setUp:198 - Waiting 5 seconds for page to fully load
+2026-02-25 15:07:09,348 - LoginValidationTest.TestAssertions - INFO - setUp:200 - Test setup completed successfully
+2026-02-25 15:07:09,349 - LoginValidationTest.TestAssertions - INFO - test_assertions:207 - ============================================================
+2026-02-25 15:07:09,350 - LoginValidationTest.TestAssertions - INFO - test_assertions:208 - STARTING TEST EXECUTION
+2026-02-25 15:07:09,350 - LoginValidationTest.TestAssertions - INFO - test_assertions:209 - ============================================================
+2026-02-25 15:07:09,350 - LoginValidationTest.TestAssertions - INFO - test_assertions:213 - Starting page title validation
+2026-02-25 15:07:09,358 - LoginValidationTest.SoftAssert - INFO - soft_assert_equal:79 - Soft Assert PASSED - Page title validation
+2026-02-25 15:07:09,358 - LoginValidationTest.TestAssertions - INFO - test_assertions:217 - Validating login button presence and visibility
+2026-02-25 15:07:09,397 - LoginValidationTest.TestAssertions - DEBUG - test_assertions:220 - Login button element found successfully
+2026-02-25 15:07:09,404 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:92 - Soft Assert PASSED - Login button visibility check
+2026-02-25 15:07:09,404 - LoginValidationTest.TestAssertions - INFO - test_assertions:228 - Validating login button clickability
+2026-02-25 15:07:09,416 - LoginValidationTest.TestAssertions - DEBUG - test_assertions:233 - Login button is clickable
+2026-02-25 15:07:09,416 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:92 - Soft Assert PASSED - Login button clickability check
+2026-02-25 15:07:09,416 - LoginValidationTest.TestAssertions - INFO - test_assertions:245 - Locating and validating login form elements
+2026-02-25 15:07:09,426 - LoginValidationTest.TestAssertions - DEBUG - test_assertions:248 - Username field located successfully
+2026-02-25 15:07:09,433 - LoginValidationTest.TestAssertions - DEBUG - test_assertions:251 - Password field located successfully
+2026-02-25 15:07:09,448 - LoginValidationTest.TestAssertions - DEBUG - test_assertions:254 - Login button located successfully
+2026-02-25 15:07:09,452 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:92 - Soft Assert PASSED - Username field visibility check
+2026-02-25 15:07:09,457 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:92 - Soft Assert PASSED - Password field visibility check
+2026-02-25 15:07:09,461 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:92 - Soft Assert PASSED - Login button visibility check
+2026-02-25 15:07:09,462 - LoginValidationTest.TestAssertions - INFO - test_assertions:261 - All login form elements validated successfully
+2026-02-25 15:07:09,462 - LoginValidationTest.TestAssertions - INFO - test_assertions:263 - Entering login credentials
+2026-02-25 15:07:09,628 - LoginValidationTest.TestAssertions - DEBUG - test_assertions:265 - Username entered
+2026-02-25 15:07:09,776 - LoginValidationTest.TestAssertions - DEBUG - test_assertions:268 - Password entered
+2026-02-25 15:07:09,776 - LoginValidationTest.TestAssertions - INFO - test_assertions:270 - Clicking login button
+2026-02-25 15:07:09,853 - LoginValidationTest.TestAssertions - INFO - test_assertions:272 - Login button clicked successfully
+2026-02-25 15:07:09,866 - LoginValidationTest.TestAssertions - INFO - test_assertions:280 - Current URL after login attempt: https://recruiterflow.com/login
+2026-02-25 15:07:09,866 - LoginValidationTest.TestAssertions - INFO - test_assertions:283 - Checking for proceed button
+2026-02-25 15:07:11,420 - LoginValidationTest.TestAssertions - DEBUG - test_assertions:286 - Proceed button found
+2026-02-25 15:07:11,424 - LoginValidationTest.TestAssertions - INFO - test_assertions:290 - Proceed button is enabled, clicking it
+2026-02-25 15:07:11,467 - LoginValidationTest.TestAssertions - INFO - test_assertions:292 - Proceed button clicked successfully
+2026-02-25 15:07:21,473 - LoginValidationTest.TestAssertions - INFO - test_assertions:305 - Login process completed successfully

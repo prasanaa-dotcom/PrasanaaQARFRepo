@@ -1,0 +1,17 @@
+2026-04-08 18:06:28,940 - LoginValidationTest.TestAssertions - INFO - setUp:206 - ============================================================
+2026-04-08 18:06:28,940 - LoginValidationTest.TestAssertions - INFO - setUp:207 - STARTING TEST SETUP
+2026-04-08 18:06:28,940 - LoginValidationTest.TestAssertions - INFO - setUp:208 - ============================================================
+2026-04-08 18:06:28,940 - LoginValidationTest.SoftAssert - INFO - __init__:70 - SoftAssert instance initialized
+2026-04-08 18:06:36,266 - LoginValidationTest.TestAssertions - INFO - setUp:216 - Browser launched and login page opened
+2026-04-08 18:06:41,272 - LoginValidationTest.TestAssertions - INFO - test_assertions:220 - ============================================================
+2026-04-08 18:06:41,273 - LoginValidationTest.TestAssertions - INFO - test_assertions:221 - STARTING TEST EXECUTION
+2026-04-08 18:06:41,273 - LoginValidationTest.TestAssertions - INFO - test_assertions:222 - ============================================================
+2026-04-08 18:06:41,284 - LoginValidationTest.SoftAssert - INFO - soft_assert_equal:78 - Soft Assert PASSED - Page title validation
+2026-04-08 18:06:41,330 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:91 - Soft Assert PASSED - Username visibility check
+2026-04-08 18:06:41,346 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:91 - Soft Assert PASSED - Password visibility check
+2026-04-08 18:06:41,357 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:91 - Soft Assert PASSED - Login button visibility check
+2026-04-08 18:06:48,330 - LoginValidationTest.TestAssertions - INFO - _safe_click:262 - //button[contains(text(), 'Proceed')] clicked successfully
+2026-04-08 18:06:58,337 - LoginValidationTest.TestAssertions - INFO - test_assertions:239 - Login process completed successfully
+2026-04-08 18:06:58,339 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:266 - Generating JPR and GSR reports
+2026-04-08 18:06:58,356 - LoginValidationTest.TestAssertions - INFO - tearDown:408 - Closing browser
+2026-04-08 18:06:58,539 - LoginValidationTest.TestAssertions - INFO - tearDown:410 - Browser closed successfully

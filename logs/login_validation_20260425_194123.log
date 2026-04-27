@@ -1,0 +1,105 @@
+2026-04-25 19:41:23,429 - LoginValidationTest.TestAssertions - INFO - setUp:173 - ============================================================
+2026-04-25 19:41:23,429 - LoginValidationTest.TestAssertions - INFO - setUp:174 - STARTING TEST SETUP
+2026-04-25 19:41:23,429 - LoginValidationTest.TestAssertions - INFO - setUp:175 - ============================================================
+2026-04-25 19:41:23,429 - LoginValidationTest.TestAssertions - INFO - setUp:178 - Initializing SoftAssert instance
+2026-04-25 19:41:23,429 - LoginValidationTest.TestAssertions - INFO - setUp:182 - Setting up Chrome WebDriver with options
+2026-04-25 19:41:24,732 - LoginValidationTest.TestAssertions - INFO - setUp:196 - ChromeDriver service created successfully
+2026-04-25 19:41:27,190 - LoginValidationTest.TestAssertions - INFO - setUp:199 - Chrome WebDriver initialized successfully
+2026-04-25 19:41:27,196 - LoginValidationTest.TestAssertions - INFO - setUp:201 - Navigating to login page: https://recruiterflow.com/login
+2026-04-25 19:41:32,810 - LoginValidationTest.TestAssertions - INFO - setUp:206 - Browser window maximized
+2026-04-25 19:41:32,810 - LoginValidationTest.TestAssertions - INFO - setUp:210 - WebDriverWait initialized: default 20s, long 50s
+2026-04-25 19:41:32,815 - LoginValidationTest.TestAssertions - INFO - setUp:218 - Page title retrieved: Login
+2026-04-25 19:41:32,825 - LoginValidationTest.TestAssertions - INFO - setUp:223 - Test setup completed successfully
+2026-04-25 19:41:32,826 - LoginValidationTest.TestAssertions - INFO - test_assertions:230 - ============================================================
+2026-04-25 19:41:32,826 - LoginValidationTest.TestAssertions - INFO - test_assertions:231 - STARTING TEST EXECUTION
+2026-04-25 19:41:32,826 - LoginValidationTest.TestAssertions - INFO - test_assertions:232 - ============================================================
+2026-04-25 19:41:32,826 - LoginValidationTest.TestAssertions - INFO - test_assertions:236 - Starting page title validation
+2026-04-25 19:41:32,828 - LoginValidationTest.SoftAssert - INFO - soft_assert_equal:92 - Soft Assert PASSED - Page title validation
+2026-04-25 19:41:32,828 - LoginValidationTest.TestAssertions - INFO - test_assertions:240 - Validating login button presence and visibility
+2026-04-25 19:41:32,853 - LoginValidationTest.TestAssertions - DEBUG - test_assertions:243 - Login button element found successfully
+2026-04-25 19:41:32,857 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - Login button visibility check
+2026-04-25 19:41:32,857 - LoginValidationTest.TestAssertions - INFO - test_assertions:250 - Validating login button clickability
+2026-04-25 19:41:32,869 - LoginValidationTest.TestAssertions - DEBUG - test_assertions:255 - Login button is clickable
+2026-04-25 19:41:32,869 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - Login button clickability check
+2026-04-25 19:41:32,869 - LoginValidationTest.TestAssertions - INFO - test_assertions:262 - Locating and validating login form elements
+2026-04-25 19:41:32,874 - LoginValidationTest.TestAssertions - DEBUG - test_assertions:265 - Username field located successfully
+2026-04-25 19:41:32,882 - LoginValidationTest.TestAssertions - DEBUG - test_assertions:268 - Password field located successfully
+2026-04-25 19:41:32,895 - LoginValidationTest.TestAssertions - DEBUG - test_assertions:271 - Login button located successfully
+2026-04-25 19:41:32,899 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - Username field visibility check
+2026-04-25 19:41:32,902 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - Password field visibility check
+2026-04-25 19:41:32,906 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - Login button visibility check
+2026-04-25 19:41:32,906 - LoginValidationTest.TestAssertions - INFO - test_assertions:278 - All login form elements validated successfully
+2026-04-25 19:41:32,906 - LoginValidationTest.TestAssertions - INFO - test_assertions:280 - Entering login credentials
+2026-04-25 19:41:33,081 - LoginValidationTest.TestAssertions - DEBUG - test_assertions:282 - Username entered
+2026-04-25 19:41:33,225 - LoginValidationTest.TestAssertions - DEBUG - test_assertions:285 - Password entered
+2026-04-25 19:41:33,225 - LoginValidationTest.TestAssertions - INFO - test_assertions:287 - Clicking login button
+2026-04-25 19:41:36,325 - LoginValidationTest.TestAssertions - INFO - test_assertions:306 - Login button clicked successfully
+2026-04-25 19:41:36,329 - LoginValidationTest.TestAssertions - INFO - test_assertions:314 - Current URL after login attempt: https://recruiterflow.com/login
+2026-04-25 19:41:36,329 - LoginValidationTest.TestAssertions - INFO - test_assertions:319 - Checking for proceed button
+2026-04-25 19:41:36,345 - LoginValidationTest.TestAssertions - DEBUG - test_assertions:332 - Proceed button found
+2026-04-25 19:41:36,351 - LoginValidationTest.TestAssertions - INFO - test_assertions:335 - Proceed button is enabled, clicking it
+2026-04-25 19:41:39,573 - LoginValidationTest.TestAssertions - INFO - test_assertions:338 - Proceed button clicked successfully
+2026-04-25 19:42:09,548 - LoginValidationTest.TestAssertions - INFO - test_assertions:349 - Login process completed successfully
+2026-04-25 19:42:09,565 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:538 - Generating JPR and GSR reports
+2026-04-25 19:42:09,565 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:541 - Locating profile / user control (header)
+2026-04-25 19:42:09,639 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - Profile / user control visible
+2026-04-25 19:42:09,639 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:557 - Profile / user control found, clicking
+2026-04-25 19:42:12,705 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:560 - Profile / user control clicked; waited 3.0s after click
+2026-04-25 19:42:12,707 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:562 - Locating Recruiterflow Agency Demo account option
+2026-04-25 19:42:12,735 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - Recruiterflow Agency Demo account option visible
+2026-04-25 19:42:12,736 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:575 - Recruiterflow Agency Demo option found, clicking
+2026-04-25 19:42:16,287 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:578 - Recruiterflow Agency Demo option clicked; waited 3.0s after click
+2026-04-25 19:42:16,320 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:581 - Candidate navbar located successfully
+2026-04-25 19:42:16,326 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - Candidate navbar visibility check
+2026-04-25 19:42:19,395 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:585 - Candidate navbar clicked successfully
+2026-04-25 19:42:19,422 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:604 - Job located successfully
+2026-04-25 19:42:19,428 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - Job Icon visibility check
+2026-04-25 19:42:22,534 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:608 - Job Icon Button clicked successfully
+2026-04-25 19:42:22,562 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:615 - Job search input located successfully
+2026-04-25 19:42:22,569 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - Job search input visibility check
+2026-04-25 19:42:22,861 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:618 - Job searched successfully
+2026-04-25 19:42:25,887 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:626 - Job three-dots menu located
+2026-04-25 19:42:25,893 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - Job three-dots menu visibility check
+2026-04-25 19:42:28,954 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:632 - Job three-dots menu clicked
+2026-04-25 19:42:28,984 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:637 - Generate Search Summary action located
+2026-04-25 19:42:29,019 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - Generate Search Summary visibility
+2026-04-25 19:42:32,123 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:643 - Generate Search Summary clicked
+2026-04-25 19:42:32,167 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:652 - GSR job/company title: Test QA Job - Search Summary Report for TestCopany
+2026-04-25 19:42:32,198 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:661 - GSR generate footer button located
+2026-04-25 19:42:32,202 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - GSR generate footer button visibility
+2026-04-25 19:42:32,467 - LoginValidationTest.TestAssertions - INFO - _safe_click:382 - GSR generate footer clicked successfully
+2026-04-25 19:42:35,489 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:674 - click_stagename action located
+2026-04-25 19:42:35,494 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - click_stagename visibility
+2026-04-25 19:42:38,537 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:680 - click_stagename clicked
+2026-04-25 19:42:38,564 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:685 -  click_editbutton located
+2026-04-25 19:42:38,573 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - click_editbutton visibility
+2026-04-25 19:42:41,644 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:691 - click_stagename clicked
+2026-04-25 19:42:41,669 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:697 - stagenameupdatebutton located
+2026-04-25 19:42:41,675 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - stagenameupdatebutton visibility
+2026-04-25 19:42:44,752 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:703 - stagenameupdatebutton clicked
+2026-04-25 19:42:44,776 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:710 - HoverCandidateDetails located
+2026-04-25 19:42:44,784 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - HoverCandidateDetails visibility
+2026-04-25 19:42:47,833 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:716 - HoverCandidateDetails clicked
+2026-04-25 19:42:47,860 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:724 - EditButtonCandidateDetails located
+2026-04-25 19:42:47,879 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - EditButtonCandidateDetails visibility
+2026-04-25 19:42:51,049 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:730 - EditButtonCandidateDetails clicked
+2026-04-25 19:42:51,076 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:739 - EditCandidatename located
+2026-04-25 19:42:51,084 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - EditButtonCandidateDetails visibility
+2026-04-25 19:42:54,148 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:745 - EditButtonCandidateDetails clicked
+2026-04-25 19:42:54,169 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:753 - EditCandidatecurrenttitle located
+2026-04-25 19:42:54,175 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - EditCandidatecurrenttitle visibility
+2026-04-25 19:42:57,225 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:759 - EditCandidatecurrenttitle clicked
+2026-04-25 19:42:57,247 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:766 - EditCandidatecurrentcompany located
+2026-04-25 19:42:57,252 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - EditCandidatecurrentcompany visibility
+2026-04-25 19:43:00,306 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:772 - EditCandidatecurrentcompany clicked
+2026-04-25 19:43:00,328 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:779 - EditCandidatelocation located
+2026-04-25 19:43:00,333 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - EditCandidatelocation visibility
+2026-04-25 19:43:03,375 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:785 - EditCandidatelocation clicked
+2026-04-25 19:43:03,405 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:792 - EditCandidateRemarkforLongList located
+2026-04-25 19:43:03,410 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - EditCandidateRemarkforLongList visibility
+2026-04-25 19:43:06,473 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:798 - EditCandidatelocation clicked
+2026-04-25 19:43:06,496 - LoginValidationTest.TestAssertions - DEBUG - JPRandGSR_Reports:805 - EditButtonCandidateDetails located
+2026-04-25 19:43:06,501 - LoginValidationTest.SoftAssert - INFO - soft_assert_true:108 - Soft Assert PASSED - clickeditpageupdatebutton visibility
+2026-04-25 19:43:09,585 - LoginValidationTest.TestAssertions - INFO - JPRandGSR_Reports:811 - clickeditpageupdatebutton clicked
+2026-04-25 19:43:09,624 - LoginValidationTest.TestAssertions - INFO - tearDown:1010 - Closing browser
+2026-04-25 19:43:09,953 - LoginValidationTest.TestAssertions - INFO - tearDown:1012 - Browser closed successfully
