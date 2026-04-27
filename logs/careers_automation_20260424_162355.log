@@ -1,0 +1,42 @@
+2026-04-24 16:23:55,850 - INFO - setup_logging:75 - Logging initialized. Log file: logs/careers_automation_20260424_162355.log
+2026-04-24 16:23:55,850 - INFO - run_automation:237 - Executing: Initialize driver
+2026-04-24 16:23:55,851 - INFO - log:11 - ====== WebDriver manager ======
+2026-04-24 16:23:56,970 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2026-04-24 16:23:57,122 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2026-04-24 16:23:57,218 - INFO - log:11 - Driver [/Users/prasanaakumar/.wdm/drivers/chromedriver/mac64/147.0.7727.117/chromedriver-mac-arm64/chromedriver] found in cache
+2026-04-24 16:24:01,313 - INFO - soft_assert:21 - ✓ PASSED: ChromeDriver initialized successfully
+2026-04-24 16:24:01,314 - INFO - run_automation:237 - Executing: Navigate to site
+2026-04-24 16:24:10,945 - INFO - navigate_to_site:90 - Navigated to: https://recruiterflow.com/rfcareers/jobs#menu | Title: Careers at Recruiterflow
+2026-04-24 16:24:10,947 - INFO - soft_assert:21 - ✓ PASSED: Navigation to https://recruiterflow.com/rfcareers/jobs#menu successful
+2026-04-24 16:24:10,947 - INFO - run_automation:237 - Executing: Click apply for job
+2026-04-24 16:24:10,978 - INFO - soft_assert:21 - ✓ PASSED: Apply for Job button is visible
+2026-04-24 16:24:13,958 - INFO - soft_assert:21 - ✓ PASSED: Apply for Job button clicked successfully
+2026-04-24 16:24:13,958 - INFO - run_automation:237 - Executing: Validate social media icons
+2026-04-24 16:24:14,124 - INFO - soft_assert:21 - ✓ PASSED: LinkedIn icon is visible
+2026-04-24 16:24:14,136 - INFO - soft_assert:21 - ✓ PASSED: LinkedIn icon data-src should match
+2026-04-24 16:24:14,136 - INFO - validate_social_media_icons:143 - LinkedIn icon validation successful
+2026-04-24 16:24:14,148 - INFO - soft_assert:21 - ✓ PASSED: Facebook icon is visible
+2026-04-24 16:24:14,158 - INFO - soft_assert:21 - ✓ PASSED: Facebook icon data-src should match
+2026-04-24 16:24:14,158 - INFO - validate_social_media_icons:143 - Facebook icon validation successful
+2026-04-24 16:24:14,175 - INFO - soft_assert:21 - ✓ PASSED: Twitter icon is visible
+2026-04-24 16:24:14,191 - INFO - soft_assert:21 - ✓ PASSED: Twitter icon data-src should match
+2026-04-24 16:24:14,193 - INFO - validate_social_media_icons:143 - Twitter icon validation successful
+2026-04-24 16:24:14,193 - INFO - soft_assert:21 - ✓ PASSED: All social media icons validated
+2026-04-24 16:24:14,193 - INFO - run_automation:237 - Executing: Test all social icons
+2026-04-24 16:24:14,202 - INFO - soft_assert:21 - ✓ PASSED: LinkedIn icon is visible
+2026-04-24 16:24:14,449 - INFO - soft_assert:21 - ✓ PASSED: LinkedIn icon clicked successfully
+2026-04-24 16:24:24,701 - INFO - soft_assert:21 - ✓ PASSED: New window opened for LinkedIn
+2026-04-24 16:24:25,371 - INFO - close_popup_windows:190 - Closing popup 1/1: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%3A%2F%2Frecruiterflow.com%2Frfcareers%2Fjobs%2F189%26source%3DLinkedIn
+2026-04-24 16:24:25,869 - INFO - soft_assert:21 - ✓ PASSED: Facebook icon is visible
+2026-04-24 16:24:26,001 - INFO - soft_assert:21 - ✓ PASSED: Facebook icon clicked successfully
+2026-04-24 16:24:26,007 - INFO - soft_assert:21 - ✓ PASSED: New window opened for Facebook
+2026-04-24 16:24:27,618 - INFO - close_popup_windows:190 - Closing popup 1/1: https://www.facebook.com/dialog/share?app_id=151156892228278&display=popup&href=https://recruiterflow.com/rfcareers/jobs/189&source=Facebook
+2026-04-24 16:24:27,706 - INFO - soft_assert:21 - ✓ PASSED: Twitter icon is visible
+2026-04-24 16:24:27,816 - INFO - soft_assert:21 - ✓ PASSED: Twitter icon clicked successfully
+2026-04-24 16:24:27,823 - INFO - soft_assert:21 - ✓ PASSED: New window opened for Twitter
+2026-04-24 16:24:35,513 - INFO - close_popup_windows:190 - Closing popup 1/1: https://x.com/intent/tweet?url=https://recruiterflow.com/rfcareers/jobs/189&source=Twitter
+2026-04-24 16:24:35,595 - INFO - soft_assert:21 - ✓ PASSED: All social icon window tests passed
+2026-04-24 16:24:35,768 - INFO - soft_assert:21 - ✓ PASSED: Browser closed successfully
+2026-04-24 16:24:35,768 - INFO - assert_all:41 - SUMMARY: 22/22 passed
+2026-04-24 16:24:35,768 - INFO - assert_all:46 - ✓ ALL ASSERTIONS PASSED!
+2026-04-24 16:24:35,768 - INFO - finalize_results:252 - 🎉 AUTOMATION COMPLETED SUCCESSFULLY!

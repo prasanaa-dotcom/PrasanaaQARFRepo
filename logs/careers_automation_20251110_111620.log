@@ -1,0 +1,99 @@
+2025-11-10 11:16:20,683 - INFO - setup_logging:179 - Logging initialized. Log file: logs/careers_automation_20251110_111620.log
+2025-11-10 11:16:20,683 - INFO - <module>:187 - Soft assertion framework initialized
+2025-11-10 11:16:20,683 - INFO - <module>:190 - Setting up Chrome options
+2025-11-10 11:16:20,683 - INFO - <module>:193 - Chrome options configured: --start-maximized
+2025-11-10 11:16:20,683 - INFO - <module>:196 - Initializing ChromeDriver using webdriver_manager
+2025-11-10 11:16:20,683 - INFO - log:11 - ====== WebDriver manager ======
+2025-11-10 11:16:21,639 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-10 11:16:22,117 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-10 11:16:22,946 - INFO - log:11 - Driver [/Users/prasanaakumar/.wdm/drivers/chromedriver/mac64/142.0.7444.61/chromedriver-mac-arm64/chromedriver] found in cache
+2025-11-10 11:16:24,957 - INFO - <module>:200 - ChromeDriver initialized successfully
+2025-11-10 11:16:24,958 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: ChromeDriver initialization successful
+2025-11-10 11:16:24,958 - INFO - <module>:211 - Navigating to: https://recruiterflow.com/rfcareers/jobs#menu
+2025-11-10 11:16:29,595 - INFO - <module>:214 - Successfully navigated to: https://recruiterflow.com/rfcareers/jobs#menu
+2025-11-10 11:16:29,602 - INFO - <module>:215 - Current page title: Careers at Recruiterflow
+2025-11-10 11:16:29,604 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Successfully navigated to https://recruiterflow.com/rfcareers/jobs#menu
+2025-11-10 11:16:29,612 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: URL validation after navigation - URL should contain 'recruiterflow.com'
+2025-11-10 11:16:29,616 - ERROR - soft_assert:51 - ✗ ASSERTION FAILED: Page title validation - Title should contain 'careers' | Details: Current title: Careers at Recruiterflow
+2025-11-10 11:16:29,617 - INFO - <module>:224 - Starting job application process
+2025-11-10 11:16:29,635 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Apply for Job button is visible and accessible
+2025-11-10 11:16:31,403 - INFO - <module>:233 - Successfully clicked 'Apply for Job' button
+2025-11-10 11:16:31,403 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Apply for Job button clicked successfully
+2025-11-10 11:16:31,404 - INFO - <module>:240 - Attempting to click LinkedIn icon
+2025-11-10 11:16:32,088 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: LinkedIn icon is visible and accessible
+2025-11-10 11:16:32,371 - INFO - <module>:250 - Successfully clicked LinkedIn icon - new window should open
+2025-11-10 11:16:32,371 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: LinkedIn icon clicked successfully
+2025-11-10 11:16:34,450 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: New window should open after clicking LinkedIn icon
+2025-11-10 11:16:34,451 - INFO - <module>:301 - Attempting to click Facebook icon
+2025-11-10 11:16:34,463 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Facebook icon is visible and accessible
+2025-11-10 11:16:34,547 - INFO - <module>:311 - Successfully clicked Facebook icon - new window should open
+2025-11-10 11:16:34,547 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Facebook icon clicked successfully
+2025-11-10 11:16:37,608 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: New window should open after clicking Facebook icon
+2025-11-10 11:16:37,608 - INFO - closeSmallWindow:269 - Starting window cleanup process
+2025-11-10 11:16:37,609 - INFO - closeSmallWindow:271 - Main window handle: 1AC0C2FA2D8E1BCBB9EE3C0FD7344B05
+2025-11-10 11:16:37,610 - INFO - closeSmallWindow:274 - Found 2 popup windows to close
+2025-11-10 11:16:37,610 - INFO - closeSmallWindow:278 - Processing popup 1/2
+2025-11-10 11:16:37,688 - INFO - closeSmallWindow:281 - Social Media Popup URL: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%3A%2F%2Frecruiterflow.com%2Frfcareers%2Fjobs%2F149%26source%3DLinkedIn
+2025-11-10 11:16:39,748 - INFO - closeSmallWindow:284 - Successfully closed popup: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%3A%2F%2Frecruiterflow.com%2Frfcareers%2Fjobs%2F149%26source%3DLinkedIn
+2025-11-10 11:16:39,749 - INFO - closeSmallWindow:278 - Processing popup 2/2
+2025-11-10 11:16:39,774 - INFO - closeSmallWindow:281 - Social Media Popup URL: https://www.facebook.com/dialog/share?app_id=151156892228278&display=popup&href=https://recruiterflow.com/rfcareers/jobs/149&source=Facebook
+2025-11-10 11:16:41,839 - INFO - closeSmallWindow:284 - Successfully closed popup: https://www.facebook.com/dialog/share?app_id=151156892228278&display=popup&href=https://recruiterflow.com/rfcareers/jobs/149&source=Facebook
+2025-11-10 11:16:41,849 - INFO - closeSmallWindow:292 - Successfully switched back to main window
+2025-11-10 11:16:43,855 - INFO - <module>:330 - Attempting to click Twitter icon
+2025-11-10 11:16:43,884 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Twitter icon is visible and accessible
+2025-11-10 11:16:43,963 - INFO - <module>:340 - Successfully clicked Twitter icon - new window should open
+2025-11-10 11:16:43,963 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Twitter icon clicked successfully
+2025-11-10 11:16:46,177 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: New window should open after clicking Twitter icon
+2025-11-10 11:16:46,178 - INFO - closeSmallWindow:269 - Starting window cleanup process
+2025-11-10 11:16:46,179 - INFO - closeSmallWindow:271 - Main window handle: 1AC0C2FA2D8E1BCBB9EE3C0FD7344B05
+2025-11-10 11:16:46,181 - INFO - closeSmallWindow:274 - Found 1 popup windows to close
+2025-11-10 11:16:46,181 - INFO - closeSmallWindow:278 - Processing popup 1/1
+2025-11-10 11:16:47,720 - INFO - closeSmallWindow:281 - Social Media Popup URL: https://x.com/intent/post?url=https%3A%2F%2Frecruiterflow.com%2Frfcareers%2Fjobs%2F149&source=Twitter
+2025-11-10 11:16:49,783 - INFO - closeSmallWindow:284 - Successfully closed popup: https://x.com/intent/post?url=https%3A%2F%2Frecruiterflow.com%2Frfcareers%2Fjobs%2F149&source=Twitter
+2025-11-10 11:16:49,801 - INFO - closeSmallWindow:292 - Successfully switched back to main window
+2025-11-10 11:16:51,806 - INFO - <module>:370 - Starting form filling process
+2025-11-10 11:16:51,807 - INFO - <module>:373 - Filling first name field
+2025-11-10 11:16:51,831 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: First name field is visible and accessible
+2025-11-10 11:16:51,999 - INFO - <module>:384 - Successfully entered first name: John
+2025-11-10 11:16:52,000 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: First name field filled with 'John'
+2025-11-10 11:16:52,004 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: First name field should contain 'John'
+2025-11-10 11:16:52,004 - INFO - <module>:394 - Filling email field
+2025-11-10 11:16:52,024 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Email field is visible and accessible
+2025-11-10 11:16:52,108 - INFO - <module>:405 - Successfully entered email: John@gmail.com
+2025-11-10 11:16:52,108 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Email field filled with 'John@gmail.com'
+2025-11-10 11:16:52,112 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Email field should contain 'John@gmail.com'
+2025-11-10 11:16:52,114 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Email should have valid format
+2025-11-10 11:16:52,114 - INFO - <module>:424 - Filling phone number field
+2025-11-10 11:16:52,130 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Phone number field is visible and accessible
+2025-11-10 11:16:52,199 - INFO - <module>:435 - Successfully entered phone number: 9888888884
+2025-11-10 11:16:52,199 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Phone number field filled with '9888888884'
+2025-11-10 11:16:52,203 - ERROR - soft_assert:51 - ✗ ASSERTION FAILED: Phone number field should contain '9888888884' | Details: Actual value: '98888 88884'
+2025-11-10 11:16:52,203 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Phone number should be 10 digits
+2025-11-10 11:16:52,203 - INFO - <module>:452 - Filling location/city field
+2025-11-10 11:16:52,216 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Location/City field is visible and accessible
+2025-11-10 11:16:52,282 - INFO - <module>:463 - Successfully entered location/city: New York
+2025-11-10 11:16:52,282 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Location/City field filled with 'New York'
+2025-11-10 11:16:52,286 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Location/City field should contain 'New York'
+2025-11-10 11:16:52,286 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: City field should contain a valid city name, not numbers
+2025-11-10 11:16:52,286 - INFO - <module>:479 - Form filling completed
+2025-11-10 11:16:52,286 - INFO - <module>:480 - Waiting 10 seconds before proceeding...
+2025-11-10 11:17:02,291 - INFO - <module>:485 - Closing browser and cleaning up resources
+2025-11-10 11:17:02,430 - INFO - <module>:488 - Browser closed successfully
+2025-11-10 11:17:02,430 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Browser closed successfully
+2025-11-10 11:17:02,430 - INFO - <module>:495 - Running final assertion summary...
+2025-11-10 11:17:02,430 - INFO - assert_all:137 - 
+================================================================================
+2025-11-10 11:17:02,430 - INFO - assert_all:138 - SOFT ASSERTION SUMMARY
+2025-11-10 11:17:02,430 - INFO - assert_all:139 - ================================================================================
+2025-11-10 11:17:02,430 - INFO - assert_all:140 - Total Assertions: 31
+2025-11-10 11:17:02,430 - INFO - assert_all:141 - Passed: 29
+2025-11-10 11:17:02,430 - INFO - assert_all:142 - Failed: 2
+2025-11-10 11:17:02,430 - ERROR - assert_all:145 - 
+2 ASSERTION(S) FAILED:
+2025-11-10 11:17:02,430 - ERROR - assert_all:147 - 1. ✗ ASSERTION FAILED: Page title validation - Title should contain 'careers' | Details: Current title: Careers at Recruiterflow
+2025-11-10 11:17:02,430 - ERROR - assert_all:147 - 2. ✗ ASSERTION FAILED: Phone number field should contain '9888888884' | Details: Actual value: '98888 88884'
+2025-11-10 11:17:02,431 - ERROR - assert_all:151 - Soft Assertion Summary: 2 out of 31 assertions failed
+2025-11-10 11:17:02,431 - ERROR - <module>:500 - ❌ AUTOMATION SCRIPT COMPLETED WITH ASSERTION FAILURES
+2025-11-10 11:17:02,431 - ERROR - <module>:501 - Soft Assertion Summary: 2 out of 31 assertions failed
+✗ ASSERTION FAILED: Page title validation - Title should contain 'careers' | Details: Current title: Careers at Recruiterflow
+✗ ASSERTION FAILED: Phone number field should contain '9888888884' | Details: Actual value: '98888 88884'

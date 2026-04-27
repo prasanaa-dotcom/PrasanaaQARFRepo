@@ -1,0 +1,56 @@
+2025-11-10 12:24:58,359 - INFO - setup_logging:181 - Logging initialized. Log file: logs/careers_automation_20251110_122458.log
+2025-11-10 12:24:58,360 - INFO - <module>:189 - Soft assertion framework initialized
+2025-11-10 12:24:58,360 - INFO - <module>:192 - Setting up Chrome options
+2025-11-10 12:24:58,360 - INFO - <module>:195 - Chrome options configured: --start-maximized
+2025-11-10 12:24:58,360 - INFO - <module>:198 - Initializing ChromeDriver using webdriver_manager
+2025-11-10 12:24:58,360 - INFO - log:11 - ====== WebDriver manager ======
+2025-11-10 12:24:58,710 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-10 12:24:58,883 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-10 12:24:59,058 - INFO - log:11 - Driver [/Users/prasanaakumar/.wdm/drivers/chromedriver/mac64/142.0.7444.61/chromedriver-mac-arm64/chromedriver] found in cache
+2025-11-10 12:25:01,285 - INFO - <module>:202 - ChromeDriver initialized successfully
+2025-11-10 12:25:01,286 - INFO - soft_assert:43 - ✓ ASSERTION PASSED: ChromeDriver initialization successful
+2025-11-10 12:25:01,286 - INFO - <module>:213 - Navigating to: https://recruiterflow.com/rfcareers/jobs#menu
+2025-11-10 12:25:04,770 - INFO - <module>:216 - Successfully navigated to: https://recruiterflow.com/rfcareers/jobs#menu
+2025-11-10 12:25:04,777 - INFO - <module>:217 - Current page title: Careers at Recruiterflow
+2025-11-10 12:25:04,779 - INFO - soft_assert:43 - ✓ ASSERTION PASSED: Successfully navigated to https://recruiterflow.com/rfcareers/jobs#menu
+2025-11-10 12:25:04,785 - INFO - soft_assert:43 - ✓ ASSERTION PASSED: URL validation after navigation - URL should contain 'recruiterflow.com'
+2025-11-10 12:25:04,791 - ERROR - soft_assert:52 - ✗ ASSERTION FAILED: Page title validation - Title should contain 'rfcareers' | Details: Current title: Careers at Recruiterflow
+2025-11-10 12:25:04,791 - INFO - <module>:226 - Starting job application process
+2025-11-10 12:25:04,811 - INFO - soft_assert:43 - ✓ ASSERTION PASSED: Apply for Job button is visible and accessible
+2025-11-10 12:25:06,349 - INFO - <module>:235 - Successfully clicked 'Apply for Job' button
+2025-11-10 12:25:06,349 - INFO - soft_assert:43 - ✓ ASSERTION PASSED: Apply for Job button clicked successfully
+2025-11-10 12:25:06,349 - INFO - <module>:242 - Attempting to click LinkedIn icon
+2025-11-10 12:25:06,497 - INFO - soft_assert:43 - ✓ ASSERTION PASSED: LinkedIn icon is visible and accessible
+2025-11-10 12:25:06,752 - INFO - <module>:252 - Successfully clicked LinkedIn icon - new window should open
+2025-11-10 12:25:06,752 - INFO - soft_assert:43 - ✓ ASSERTION PASSED: LinkedIn icon clicked successfully
+2025-11-10 12:25:08,824 - ERROR - <module>:266 - Failed to click LinkedIn icon: Message: 
+
+2025-11-10 12:25:08,824 - ERROR - soft_assert:52 - ✗ ASSERTION FAILED: LinkedIn icon should be clickable | Details: Message: 
+
+2025-11-10 12:25:08,824 - INFO - <module>:305 - Attempting to click Facebook icon
+2025-11-10 12:25:08,854 - INFO - soft_assert:43 - ✓ ASSERTION PASSED: Facebook icon is visible and accessible
+2025-11-10 12:25:09,457 - INFO - <module>:315 - Successfully clicked Facebook icon - new window should open
+2025-11-10 12:25:09,457 - INFO - soft_assert:43 - ✓ ASSERTION PASSED: Facebook icon clicked successfully
+2025-11-10 12:25:11,810 - INFO - soft_assert:43 - ✓ ASSERTION PASSED: New window should open after clicking Facebook icon
+2025-11-10 12:25:11,811 - INFO - closeSmallWindow:273 - Starting window cleanup process
+2025-11-10 12:25:11,811 - INFO - closeSmallWindow:275 - Main window handle: C1CC6CD5E691ECEFCC05C6DC3BB0E6C9
+2025-11-10 12:25:11,812 - INFO - closeSmallWindow:278 - Found 2 popup windows to close
+2025-11-10 12:25:11,812 - INFO - closeSmallWindow:282 - Processing popup 1/2
+2025-11-10 12:25:11,907 - INFO - closeSmallWindow:285 - Social Media Popup URL: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%3A%2F%2Frecruiterflow.com%2Frfcareers%2Fjobs%2F149%26source%3DLinkedIn
+2025-11-10 12:25:13,975 - INFO - closeSmallWindow:288 - Successfully closed popup: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%3A%2F%2Frecruiterflow.com%2Frfcareers%2Fjobs%2F149%26source%3DLinkedIn
+2025-11-10 12:25:13,975 - INFO - closeSmallWindow:282 - Processing popup 2/2
+2025-11-10 12:25:13,997 - INFO - closeSmallWindow:285 - Social Media Popup URL: https://www.facebook.com/dialog/share?app_id=151156892228278&display=popup&href=https://recruiterflow.com/rfcareers/jobs/149&source=Facebook
+2025-11-10 12:25:16,058 - INFO - closeSmallWindow:288 - Successfully closed popup: https://www.facebook.com/dialog/share?app_id=151156892228278&display=popup&href=https://recruiterflow.com/rfcareers/jobs/149&source=Facebook
+2025-11-10 12:25:16,062 - INFO - closeSmallWindow:296 - Successfully switched back to main window
+2025-11-10 12:25:18,067 - INFO - <module>:334 - Attempting to click Twitter icon
+2025-11-10 12:25:18,096 - INFO - soft_assert:43 - ✓ ASSERTION PASSED: Twitter icon is visible and accessible
+2025-11-10 12:25:18,344 - INFO - <module>:344 - Successfully clicked Twitter icon - new window should open
+2025-11-10 12:25:18,344 - INFO - soft_assert:43 - ✓ ASSERTION PASSED: Twitter icon clicked successfully
+2025-11-10 12:25:20,379 - INFO - soft_assert:43 - ✓ ASSERTION PASSED: New window should open after clicking Twitter icon
+2025-11-10 12:25:20,380 - INFO - closeSmallWindow:273 - Starting window cleanup process
+2025-11-10 12:25:20,380 - INFO - closeSmallWindow:275 - Main window handle: C1CC6CD5E691ECEFCC05C6DC3BB0E6C9
+2025-11-10 12:25:20,381 - INFO - closeSmallWindow:278 - Found 1 popup windows to close
+2025-11-10 12:25:20,381 - INFO - closeSmallWindow:282 - Processing popup 1/1
+2025-11-10 12:25:20,695 - INFO - closeSmallWindow:285 - Social Media Popup URL: https://x.com/intent/post?url=https%3A%2F%2Frecruiterflow.com%2Frfcareers%2Fjobs%2F149&source=Twitter
+2025-11-10 12:25:22,757 - INFO - closeSmallWindow:288 - Successfully closed popup: https://x.com/intent/post?url=https%3A%2F%2Frecruiterflow.com%2Frfcareers%2Fjobs%2F149&source=Twitter
+2025-11-10 12:25:22,768 - INFO - closeSmallWindow:296 - Successfully switched back to main window

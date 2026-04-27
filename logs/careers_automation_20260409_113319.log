@@ -1,0 +1,31 @@
+2026-04-09 11:33:19,096 - INFO - setup_logging:75 - Logging initialized. Log file: logs/careers_automation_20260409_113319.log
+2026-04-09 11:33:19,097 - INFO - run_automation:209 - Executing: Initialize driver
+2026-04-09 11:33:19,097 - INFO - log:11 - ====== WebDriver manager ======
+2026-04-09 11:33:19,510 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2026-04-09 11:33:19,625 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2026-04-09 11:33:19,786 - INFO - log:11 - Driver [/Users/prasanaakumar/.wdm/drivers/chromedriver/mac64/146.0.7680.165/chromedriver-mac-arm64/chromedriver] found in cache
+2026-04-09 11:33:21,487 - INFO - soft_assert:21 - ✓ PASSED: ChromeDriver initialized successfully
+2026-04-09 11:33:21,487 - INFO - run_automation:209 - Executing: Navigate to site
+2026-04-09 11:33:50,269 - INFO - navigate_to_site:90 - Navigated to: https://recruiterflow.com/rfcareers/jobs#menu | Title: Careers at Recruiterflow
+2026-04-09 11:33:50,270 - INFO - soft_assert:21 - ✓ PASSED: Navigation to https://recruiterflow.com/rfcareers/jobs#menu successful
+2026-04-09 11:33:50,270 - INFO - run_automation:209 - Executing: Click apply for job
+2026-04-09 11:33:50,300 - INFO - soft_assert:21 - ✓ PASSED: Apply for Job button is visible
+2026-04-09 11:33:52,845 - INFO - soft_assert:21 - ✓ PASSED: Apply for Job button clicked successfully
+2026-04-09 11:33:52,845 - INFO - run_automation:209 - Executing: Validate social media icons
+2026-04-09 11:33:53,009 - ERROR - soft_assert:27 - ✗ FAILED: LinkedIn icon should be visible
+2026-04-09 11:33:53,013 - INFO - soft_assert:21 - ✓ PASSED: LinkedIn icon data-src should match
+2026-04-09 11:33:53,025 - ERROR - soft_assert:27 - ✗ FAILED: Facebook icon should be visible
+2026-04-09 11:33:53,029 - INFO - soft_assert:21 - ✓ PASSED: Facebook icon data-src should match
+2026-04-09 11:33:53,041 - ERROR - soft_assert:27 - ✗ FAILED: Twitter icon should be visible
+2026-04-09 11:33:53,045 - INFO - soft_assert:21 - ✓ PASSED: Twitter icon data-src should match
+2026-04-09 11:33:53,045 - ERROR - soft_assert:27 - ✗ FAILED: Social media icon validation had errors
+2026-04-09 11:33:53,045 - ERROR - run_automation:211 - Failed at: Validate social media icons
+2026-04-09 11:33:53,152 - INFO - soft_assert:21 - ✓ PASSED: Browser closed successfully
+2026-04-09 11:33:53,152 - INFO - assert_all:41 - SUMMARY: 8/12 passed
+2026-04-09 11:33:53,152 - ERROR - assert_all:44 - 4 out of 12 assertions failed
+2026-04-09 11:33:53,152 - ERROR - finalize_results:227 - ❌ AUTOMATION COMPLETED WITH FAILURES
+2026-04-09 11:33:53,153 - ERROR - finalize_results:228 - 4 out of 12 assertions failed
+✗ FAILED: LinkedIn icon should be visible
+✗ FAILED: Facebook icon should be visible
+✗ FAILED: Twitter icon should be visible
+✗ FAILED: Social media icon validation had errors

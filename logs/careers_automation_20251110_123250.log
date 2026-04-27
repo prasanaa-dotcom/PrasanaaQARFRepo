@@ -1,0 +1,10 @@
+2025-11-10 12:32:50,060 - INFO - setup_logging:181 - Logging initialized. Log file: logs/careers_automation_20251110_123250.log
+2025-11-10 12:32:50,061 - INFO - <module>:189 - Soft assertion framework initialized
+2025-11-10 12:32:50,062 - INFO - <module>:192 - Setting up Chrome options
+2025-11-10 12:32:50,062 - INFO - <module>:195 - Chrome options configured: --start-maximized
+2025-11-10 12:32:50,063 - INFO - <module>:198 - Initializing ChromeDriver using webdriver_manager
+2025-11-10 12:32:50,064 - INFO - log:11 - ====== WebDriver manager ======
+2025-11-10 12:32:50,534 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-10 12:32:50,592 - ERROR - <module>:205 - Failed to initialize ChromeDriver: Could not reach host. Are you offline?
+2025-11-10 12:32:50,594 - ERROR - soft_assert:52 - ✗ ASSERTION FAILED: ChromeDriver should initialize successfully | Details: Could not reach host. Are you offline?
+2025-11-10 12:32:50,600 - CRITICAL - <module>:208 - Cannot continue without WebDriver. Exiting...

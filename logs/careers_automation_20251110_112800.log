@@ -1,0 +1,30 @@
+2025-11-10 11:28:00,562 - INFO - setup_logging:179 - Logging initialized. Log file: logs/careers_automation_20251110_112800.log
+2025-11-10 11:28:00,563 - INFO - <module>:187 - Soft assertion framework initialized
+2025-11-10 11:28:00,563 - INFO - <module>:190 - Setting up Chrome options
+2025-11-10 11:28:00,563 - INFO - <module>:193 - Chrome options configured: --start-maximized
+2025-11-10 11:28:00,563 - INFO - <module>:196 - Initializing ChromeDriver using webdriver_manager
+2025-11-10 11:28:00,563 - INFO - log:11 - ====== WebDriver manager ======
+2025-11-10 11:28:01,337 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-10 11:28:02,700 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-10 11:28:03,034 - INFO - log:11 - Driver [/Users/prasanaakumar/.wdm/drivers/chromedriver/mac64/142.0.7444.61/chromedriver-mac-arm64/chromedriver] found in cache
+2025-11-10 11:28:04,900 - INFO - <module>:200 - ChromeDriver initialized successfully
+2025-11-10 11:28:04,901 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: ChromeDriver initialization successful
+2025-11-10 11:28:04,901 - INFO - <module>:211 - Navigating to: https://recruiterflow.com/rfcareers/jobs#menu
+2025-11-10 11:28:10,178 - INFO - <module>:214 - Successfully navigated to: https://recruiterflow.com/rfcareers/jobs#menu
+2025-11-10 11:28:10,193 - INFO - <module>:215 - Current page title: Careers at Recruiterflow
+2025-11-10 11:28:10,194 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Successfully navigated to https://recruiterflow.com/rfcareers/jobs#menu
+2025-11-10 11:28:10,202 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: URL validation after navigation - URL should contain 'recruiterflow.com'
+2025-11-10 11:28:10,206 - ERROR - soft_assert:51 - ✗ ASSERTION FAILED: Page title validation - Title should contain 'rfcareers' | Details: Current title: Careers at Recruiterflow
+2025-11-10 11:28:10,206 - INFO - <module>:224 - Starting job application process
+2025-11-10 11:28:10,226 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Apply for Job button is visible and accessible
+2025-11-10 11:28:11,829 - INFO - <module>:233 - Successfully clicked 'Apply for Job' button
+2025-11-10 11:28:11,829 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Apply for Job button clicked successfully
+2025-11-10 11:28:11,830 - INFO - <module>:240 - Attempting to click LinkedIn icon
+2025-11-10 11:28:12,570 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: LinkedIn icon is visible and accessible
+2025-11-10 11:28:12,819 - INFO - <module>:250 - Successfully clicked LinkedIn icon - new window should open
+2025-11-10 11:28:12,819 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: LinkedIn icon clicked successfully
+2025-11-10 11:28:14,945 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: New window should open after clicking LinkedIn icon
+2025-11-10 11:28:14,945 - INFO - <module>:301 - Attempting to click Facebook icon
+2025-11-10 11:28:14,960 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Facebook icon is visible and accessible
+2025-11-10 11:28:15,202 - INFO - <module>:311 - Successfully clicked Facebook icon - new window should open
+2025-11-10 11:28:15,202 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: Facebook icon clicked successfully

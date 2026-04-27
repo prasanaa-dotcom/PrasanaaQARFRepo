@@ -1,0 +1,151 @@
+2025-11-11 13:16:45,180 - INFO - setup_logging:220 - Logging initialized. Log file: logs/careers_automation_20251111_131645.log
+2025-11-11 13:16:45,180 - INFO - initialize_driver:225 - Setting up Chrome options
+2025-11-11 13:16:45,180 - INFO - initialize_driver:228 - Chrome options configured: --start-maximized
+2025-11-11 13:16:45,181 - INFO - initialize_driver:230 - Initializing ChromeDriver using webdriver_manager
+2025-11-11 13:16:45,181 - INFO - log:11 - ====== WebDriver manager ======
+2025-11-11 13:16:45,834 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-11 13:16:46,069 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-11 13:16:46,196 - INFO - log:11 - Driver [/Users/prasanaakumar/.wdm/drivers/chromedriver/mac64/142.0.7444.61/chromedriver-mac-arm64/chromedriver] found in cache
+2025-11-11 13:16:48,539 - INFO - initialize_driver:234 - ChromeDriver initialized successfully
+2025-11-11 13:16:48,539 - INFO - soft_assert:45 - ✓ ASSERTION PASSED: ChromeDriver initialization successful
+2025-11-11 13:16:48,540 - INFO - navigate_to_site:245 - Navigating to: https://recruiterflow.com/rfcareers/jobs#menu
+2025-11-11 13:16:51,701 - INFO - navigate_to_site:248 - Successfully navigated to: https://recruiterflow.com/rfcareers/jobs#menu
+2025-11-11 13:16:51,710 - INFO - navigate_to_site:249 - Current page title: Careers at Recruiterflow
+2025-11-11 13:16:51,710 - INFO - soft_assert:45 - ✓ ASSERTION PASSED: Successfully navigated to https://recruiterflow.com/rfcareers/jobs#menu
+2025-11-11 13:16:51,713 - INFO - click_apply_for_job:259 - Starting job application process
+2025-11-11 13:16:51,734 - INFO - soft_assert:45 - ✓ ASSERTION PASSED: Apply for Job button is visible and accessible
+2025-11-11 13:16:53,355 - INFO - click_apply_for_job:269 - Successfully clicked 'Apply for Job' button
+2025-11-11 13:16:53,355 - INFO - soft_assert:45 - ✓ ASSERTION PASSED: Apply for Job button clicked successfully
+2025-11-11 13:16:53,565 - ERROR - click_apply_for_job:289 - Failed to click 'Apply for Job' button: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@data-src='https://d30417wqrqt2r9.cloudfront.net/static/css/rf-icons/twitter-icon.svg']"}
+  (Session info: chrome=142.0.7444.135); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+0   chromedriver                        0x0000000102a233d8 cxxbridge1$str$ptr + 2941356
+1   chromedriver                        0x0000000102a1b094 cxxbridge1$str$ptr + 2907752
+2   chromedriver                        0x00000001025322c4 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74028
+3   chromedriver                        0x00000001025798b4 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 366364
+4   chromedriver                        0x00000001025bad84 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 633836
+5   chromedriver                        0x000000010256df18 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318848
+6   chromedriver                        0x00000001029e581c cxxbridge1$str$ptr + 2688496
+7   chromedriver                        0x00000001029e9038 cxxbridge1$str$ptr + 2702860
+8   chromedriver                        0x00000001029c6634 cxxbridge1$str$ptr + 2561032
+9   chromedriver                        0x00000001029e9910 cxxbridge1$str$ptr + 2705124
+10  chromedriver                        0x00000001029b7ed4 cxxbridge1$str$ptr + 2501800
+11  chromedriver                        0x0000000102a09a40 cxxbridge1$str$ptr + 2836500
+12  chromedriver                        0x0000000102a09bc4 cxxbridge1$str$ptr + 2836888
+13  chromedriver                        0x0000000102a1ace4 cxxbridge1$str$ptr + 2906808
+14  libsystem_pthread.dylib             0x000000019cfb8c08 _pthread_start + 136
+15  libsystem_pthread.dylib             0x000000019cfb3ba8 thread_start + 8
+
+2025-11-11 13:16:53,565 - ERROR - soft_assert:54 - ✗ ASSERTION FAILED: Apply for Job button should be clickable | Details: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@data-src='https://d30417wqrqt2r9.cloudfront.net/static/css/rf-icons/twitter-icon.svg']"}
+  (Session info: chrome=142.0.7444.135); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+0   chromedriver                        0x0000000102a233d8 cxxbridge1$str$ptr + 2941356
+1   chromedriver                        0x0000000102a1b094 cxxbridge1$str$ptr + 2907752
+2   chromedriver                        0x00000001025322c4 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74028
+3   chromedriver                        0x00000001025798b4 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 366364
+4   chromedriver                        0x00000001025bad84 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 633836
+5   chromedriver                        0x000000010256df18 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318848
+6   chromedriver                        0x00000001029e581c cxxbridge1$str$ptr + 2688496
+7   chromedriver                        0x00000001029e9038 cxxbridge1$str$ptr + 2702860
+8   chromedriver                        0x00000001029c6634 cxxbridge1$str$ptr + 2561032
+9   chromedriver                        0x00000001029e9910 cxxbridge1$str$ptr + 2705124
+10  chromedriver                        0x00000001029b7ed4 cxxbridge1$str$ptr + 2501800
+11  chromedriver                        0x0000000102a09a40 cxxbridge1$str$ptr + 2836500
+12  chromedriver                        0x0000000102a09bc4 cxxbridge1$str$ptr + 2836888
+13  chromedriver                        0x0000000102a1ace4 cxxbridge1$str$ptr + 2906808
+14  libsystem_pthread.dylib             0x000000019cfb8c08 _pthread_start + 136
+15  libsystem_pthread.dylib             0x000000019cfb3ba8 thread_start + 8
+
+2025-11-11 13:16:53,566 - INFO - click_social_icon_and_verify_window:302 - Attempting to click LinkedIn icon
+2025-11-11 13:16:53,578 - INFO - soft_assert:45 - ✓ ASSERTION PASSED: LinkedIn icon is visible and accessible
+2025-11-11 13:16:53,835 - INFO - click_social_icon_and_verify_window:313 - Successfully clicked LinkedIn icon - new window should open
+2025-11-11 13:16:53,835 - INFO - soft_assert:45 - ✓ ASSERTION PASSED: LinkedIn icon clicked successfully
+2025-11-11 13:17:07,194 - INFO - _verify_new_window_enhanced:349 - New window opened successfully (detected after manual check)
+2025-11-11 13:17:07,195 - INFO - soft_assert:45 - ✓ ASSERTION PASSED: New window opened after clicking LinkedIn icon (manual verification)
+2025-11-11 13:17:07,195 - INFO - close_popup_windows:368 - Starting window cleanup process
+2025-11-11 13:17:07,197 - INFO - close_popup_windows:370 - Main window handle: FF49D718BEB4039563867B0DAE62E41C
+2025-11-11 13:17:07,199 - INFO - close_popup_windows:373 - Found 1 popup windows to close
+2025-11-11 13:17:07,200 - INFO - close_popup_windows:377 - Processing popup 1/1
+2025-11-11 13:17:07,224 - INFO - close_popup_windows:380 - Social Media Popup URL: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%3A%2F%2Frecruiterflow.com%2Frfcareers%2Fjobs%2F149%26source%3DLinkedIn
+2025-11-11 13:17:09,284 - INFO - close_popup_windows:383 - Successfully closed popup: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%3A%2F%2Frecruiterflow.com%2Frfcareers%2Fjobs%2F149%26source%3DLinkedIn
+2025-11-11 13:17:09,291 - INFO - close_popup_windows:391 - Successfully switched back to main window
+2025-11-11 13:17:11,296 - INFO - click_social_icon_and_verify_window:302 - Attempting to click Facebook icon
+2025-11-11 13:17:11,323 - INFO - soft_assert:45 - ✓ ASSERTION PASSED: Facebook icon is visible and accessible
+2025-11-11 13:17:11,596 - INFO - click_social_icon_and_verify_window:313 - Successfully clicked Facebook icon - new window should open
+2025-11-11 13:17:11,596 - INFO - soft_assert:45 - ✓ ASSERTION PASSED: Facebook icon clicked successfully
+2025-11-11 13:17:13,608 - INFO - soft_assert:45 - ✓ ASSERTION PASSED: New window should open after clicking Facebook icon
+2025-11-11 13:17:13,609 - INFO - close_popup_windows:368 - Starting window cleanup process
+2025-11-11 13:17:13,611 - INFO - close_popup_windows:370 - Main window handle: FF49D718BEB4039563867B0DAE62E41C
+2025-11-11 13:17:13,612 - INFO - close_popup_windows:373 - Found 1 popup windows to close
+2025-11-11 13:17:13,612 - INFO - close_popup_windows:377 - Processing popup 1/1
+2025-11-11 13:17:13,623 - INFO - close_popup_windows:380 - Social Media Popup URL: https://www.facebook.com/dialog/share?app_id=151156892228278&display=popup&href=https://recruiterflow.com/rfcareers/jobs/149&source=Facebook
+2025-11-11 13:17:15,685 - INFO - close_popup_windows:383 - Successfully closed popup: https://www.facebook.com/dialog/share?app_id=151156892228278&display=popup&href=https://recruiterflow.com/rfcareers/jobs/149&source=Facebook
+2025-11-11 13:17:15,696 - INFO - close_popup_windows:391 - Successfully switched back to main window
+2025-11-11 13:17:17,701 - INFO - click_social_icon_and_verify_window:302 - Attempting to click Twitter icon
+2025-11-11 13:17:17,724 - INFO - soft_assert:45 - ✓ ASSERTION PASSED: Twitter icon is visible and accessible
+2025-11-11 13:17:17,977 - INFO - click_social_icon_and_verify_window:313 - Successfully clicked Twitter icon - new window should open
+2025-11-11 13:17:17,977 - INFO - soft_assert:45 - ✓ ASSERTION PASSED: Twitter icon clicked successfully
+2025-11-11 13:17:19,987 - INFO - soft_assert:45 - ✓ ASSERTION PASSED: New window should open after clicking Twitter icon
+2025-11-11 13:17:19,987 - INFO - close_popup_windows:368 - Starting window cleanup process
+2025-11-11 13:17:19,988 - INFO - close_popup_windows:370 - Main window handle: FF49D718BEB4039563867B0DAE62E41C
+2025-11-11 13:17:19,989 - INFO - close_popup_windows:373 - Found 1 popup windows to close
+2025-11-11 13:17:19,989 - INFO - close_popup_windows:377 - Processing popup 1/1
+2025-11-11 13:17:20,301 - INFO - close_popup_windows:380 - Social Media Popup URL: https://x.com/intent/post?url=https%3A%2F%2Frecruiterflow.com%2Frfcareers%2Fjobs%2F149&source=Twitter
+2025-11-11 13:17:22,362 - INFO - close_popup_windows:383 - Successfully closed popup: https://x.com/intent/post?url=https%3A%2F%2Frecruiterflow.com%2Frfcareers%2Fjobs%2F149&source=Twitter
+2025-11-11 13:17:22,372 - INFO - close_popup_windows:391 - Successfully switched back to main window
+2025-11-11 13:17:24,378 - INFO - cleanup:412 - Closing browser and cleaning up resources
+2025-11-11 13:17:24,580 - INFO - cleanup:416 - Browser closed successfully
+2025-11-11 13:17:24,580 - INFO - soft_assert:45 - ✓ ASSERTION PASSED: Browser closed successfully
+2025-11-11 13:17:24,581 - INFO - finalize_results:450 - Running final assertion summary...
+2025-11-11 13:17:24,581 - INFO - assert_all:157 - 
+================================================================================
+2025-11-11 13:17:24,581 - INFO - assert_all:158 - SOFT ASSERTION SUMMARY
+2025-11-11 13:17:24,581 - INFO - assert_all:159 - ================================================================================
+2025-11-11 13:17:24,581 - INFO - assert_all:160 - Total Assertions: 15
+2025-11-11 13:17:24,581 - INFO - assert_all:161 - Passed: 14
+2025-11-11 13:17:24,581 - INFO - assert_all:162 - Failed: 1
+2025-11-11 13:17:24,581 - ERROR - assert_all:165 - 
+1 ASSERTION(S) FAILED:
+2025-11-11 13:17:24,581 - ERROR - assert_all:167 - 1. ✗ ASSERTION FAILED: Apply for Job button should be clickable | Details: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@data-src='https://d30417wqrqt2r9.cloudfront.net/static/css/rf-icons/twitter-icon.svg']"}
+  (Session info: chrome=142.0.7444.135); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+0   chromedriver                        0x0000000102a233d8 cxxbridge1$str$ptr + 2941356
+1   chromedriver                        0x0000000102a1b094 cxxbridge1$str$ptr + 2907752
+2   chromedriver                        0x00000001025322c4 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74028
+3   chromedriver                        0x00000001025798b4 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 366364
+4   chromedriver                        0x00000001025bad84 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 633836
+5   chromedriver                        0x000000010256df18 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318848
+6   chromedriver                        0x00000001029e581c cxxbridge1$str$ptr + 2688496
+7   chromedriver                        0x00000001029e9038 cxxbridge1$str$ptr + 2702860
+8   chromedriver                        0x00000001029c6634 cxxbridge1$str$ptr + 2561032
+9   chromedriver                        0x00000001029e9910 cxxbridge1$str$ptr + 2705124
+10  chromedriver                        0x00000001029b7ed4 cxxbridge1$str$ptr + 2501800
+11  chromedriver                        0x0000000102a09a40 cxxbridge1$str$ptr + 2836500
+12  chromedriver                        0x0000000102a09bc4 cxxbridge1$str$ptr + 2836888
+13  chromedriver                        0x0000000102a1ace4 cxxbridge1$str$ptr + 2906808
+14  libsystem_pthread.dylib             0x000000019cfb8c08 _pthread_start + 136
+15  libsystem_pthread.dylib             0x000000019cfb3ba8 thread_start + 8
+
+2025-11-11 13:17:24,582 - ERROR - assert_all:171 - Soft Assertion Summary: 1 out of 15 assertions failed
+2025-11-11 13:17:24,582 - ERROR - finalize_results:456 - ❌ AUTOMATION SCRIPT COMPLETED WITH ASSERTION FAILURES
+2025-11-11 13:17:24,582 - ERROR - finalize_results:457 - Soft Assertion Summary: 1 out of 15 assertions failed
+✗ ASSERTION FAILED: Apply for Job button should be clickable | Details: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@data-src='https://d30417wqrqt2r9.cloudfront.net/static/css/rf-icons/twitter-icon.svg']"}
+  (Session info: chrome=142.0.7444.135); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+0   chromedriver                        0x0000000102a233d8 cxxbridge1$str$ptr + 2941356
+1   chromedriver                        0x0000000102a1b094 cxxbridge1$str$ptr + 2907752
+2   chromedriver                        0x00000001025322c4 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74028
+3   chromedriver                        0x00000001025798b4 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 366364
+4   chromedriver                        0x00000001025bad84 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 633836
+5   chromedriver                        0x000000010256df18 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318848
+6   chromedriver                        0x00000001029e581c cxxbridge1$str$ptr + 2688496
+7   chromedriver                        0x00000001029e9038 cxxbridge1$str$ptr + 2702860
+8   chromedriver                        0x00000001029c6634 cxxbridge1$str$ptr + 2561032
+9   chromedriver                        0x00000001029e9910 cxxbridge1$str$ptr + 2705124
+10  chromedriver                        0x00000001029b7ed4 cxxbridge1$str$ptr + 2501800
+11  chromedriver                        0x0000000102a09a40 cxxbridge1$str$ptr + 2836500
+12  chromedriver                        0x0000000102a09bc4 cxxbridge1$str$ptr + 2836888
+13  chromedriver                        0x0000000102a1ace4 cxxbridge1$str$ptr + 2906808
+14  libsystem_pthread.dylib             0x000000019cfb8c08 _pthread_start + 136
+15  libsystem_pthread.dylib             0x000000019cfb3ba8 thread_start + 8
+

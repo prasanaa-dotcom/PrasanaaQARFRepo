@@ -1,0 +1,12 @@
+2025-11-10 11:40:23,355 - INFO - setup_logging:179 - Logging initialized. Log file: logs/careers_automation_20251110_114023.log
+2025-11-10 11:40:23,355 - INFO - <module>:187 - Soft assertion framework initialized
+2025-11-10 11:40:23,355 - INFO - <module>:190 - Setting up Chrome options
+2025-11-10 11:40:23,355 - INFO - <module>:193 - Chrome options configured: --start-maximized
+2025-11-10 11:40:23,355 - INFO - <module>:196 - Initializing ChromeDriver using webdriver_manager
+2025-11-10 11:40:23,355 - INFO - log:11 - ====== WebDriver manager ======
+2025-11-10 11:40:24,295 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-10 11:40:24,742 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-10 11:40:25,422 - INFO - log:11 - Driver [/Users/prasanaakumar/.wdm/drivers/chromedriver/mac64/142.0.7444.61/chromedriver-mac-arm64/chromedriver] found in cache
+2025-11-10 11:40:27,353 - INFO - <module>:200 - ChromeDriver initialized successfully
+2025-11-10 11:40:27,353 - INFO - soft_assert:42 - ✓ ASSERTION PASSED: ChromeDriver initialization successful
+2025-11-10 11:40:27,354 - INFO - <module>:211 - Navigating to: https://recruiterflow.com/rfcareers/jobs#menu

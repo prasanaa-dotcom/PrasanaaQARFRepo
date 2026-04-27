@@ -1,0 +1,48 @@
+2025-11-14 14:58:00,019 - INFO - setup_logging:75 - Logging initialized. Log file: logs/careers_automation_20251114_145800.log
+2025-11-14 14:58:00,019 - INFO - run_automation:202 - Executing: Initialize driver
+2025-11-14 14:58:00,019 - INFO - log:11 - ====== WebDriver manager ======
+2025-11-14 14:58:00,976 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-14 14:58:01,110 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-14 14:58:01,222 - INFO - log:11 - There is no [mac64] chromedriver "142.0.7444.162" for browser google-chrome "142.0.7444" in cache
+2025-11-14 14:58:01,230 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-14 14:58:01,495 - INFO - log:11 - WebDriver version 142.0.7444.162 selected
+2025-11-14 14:58:01,499 - INFO - log:11 - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/142.0.7444.162/mac-arm64/chromedriver-mac-arm64.zip
+2025-11-14 14:58:01,499 - INFO - log:11 - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/142.0.7444.162/mac-arm64/chromedriver-mac-arm64.zip
+2025-11-14 14:58:01,646 - INFO - log:11 - Driver downloading response is 200
+2025-11-14 14:58:02,402 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-14 14:58:02,672 - INFO - log:11 - Driver has been saved in cache [/Users/prasanaakumar/.wdm/drivers/chromedriver/mac64/142.0.7444.162]
+2025-11-14 14:58:06,831 - INFO - soft_assert:21 - ✓ PASSED: ChromeDriver initialized successfully
+2025-11-14 14:58:06,836 - INFO - run_automation:202 - Executing: Navigate to site
+2025-11-14 14:58:10,627 - INFO - navigate_to_site:90 - Navigated to: https://recruiterflow.com/rfcareers/jobs#menu | Title: Careers at Recruiterflow
+2025-11-14 14:58:10,628 - INFO - soft_assert:21 - ✓ PASSED: Navigation to https://recruiterflow.com/rfcareers/jobs#menu successful
+2025-11-14 14:58:10,628 - INFO - run_automation:202 - Executing: Click apply for job
+2025-11-14 14:58:10,666 - INFO - soft_assert:21 - ✓ PASSED: Apply for Job button is visible
+2025-11-14 14:58:12,637 - INFO - soft_assert:21 - ✓ PASSED: Apply for Job button clicked successfully
+2025-11-14 14:58:12,638 - INFO - run_automation:202 - Executing: Validate social media icons
+2025-11-14 14:58:12,861 - INFO - soft_assert:21 - ✓ PASSED: LinkedIn icon should be visible
+2025-11-14 14:58:12,866 - INFO - soft_assert:21 - ✓ PASSED: LinkedIn icon data-src should match
+2025-11-14 14:58:12,866 - INFO - validate_social_media_icons:118 - LinkedIn icon validation successful
+2025-11-14 14:58:12,882 - INFO - soft_assert:21 - ✓ PASSED: Facebook icon should be visible
+2025-11-14 14:58:12,888 - INFO - soft_assert:21 - ✓ PASSED: Facebook icon data-src should match
+2025-11-14 14:58:12,889 - INFO - validate_social_media_icons:118 - Facebook icon validation successful
+2025-11-14 14:58:12,922 - INFO - soft_assert:21 - ✓ PASSED: Twitter icon should be visible
+2025-11-14 14:58:12,926 - INFO - soft_assert:21 - ✓ PASSED: Twitter icon data-src should match
+2025-11-14 14:58:12,926 - INFO - validate_social_media_icons:118 - Twitter icon validation successful
+2025-11-14 14:58:12,927 - INFO - soft_assert:21 - ✓ PASSED: All social media icons validated
+2025-11-14 14:58:12,927 - INFO - run_automation:202 - Executing: Test all social icons
+2025-11-14 14:58:12,942 - INFO - soft_assert:21 - ✓ PASSED: LinkedIn icon is visible
+2025-11-14 14:58:13,284 - INFO - soft_assert:21 - ✓ PASSED: LinkedIn icon clicked successfully
+2025-11-14 14:58:23,624 - INFO - soft_assert:21 - ✓ PASSED: New window opened for LinkedIn
+2025-11-14 14:58:23,645 - INFO - close_popup_windows:163 - Closing popup 1/1: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%3A%2F%2Frecruiterflow.com%2Frfcareers%2Fjobs%2F161%26source%3DLinkedIn
+2025-11-14 14:58:23,796 - INFO - soft_assert:21 - ✓ PASSED: Facebook icon is visible
+2025-11-14 14:58:24,049 - INFO - soft_assert:21 - ✓ PASSED: Facebook icon clicked successfully
+2025-11-14 14:58:24,055 - INFO - soft_assert:21 - ✓ PASSED: New window opened for Facebook
+2025-11-14 14:58:24,930 - INFO - close_popup_windows:163 - Closing popup 1/1: https://www.facebook.com/dialog/share?app_id=151156892228278&display=popup&href=https://recruiterflow.com/rfcareers/jobs/161&source=Facebook
+2025-11-14 14:58:25,022 - INFO - soft_assert:21 - ✓ PASSED: Twitter icon is visible
+2025-11-14 14:58:25,250 - INFO - soft_assert:21 - ✓ PASSED: Twitter icon clicked successfully
+2025-11-14 14:58:25,264 - INFO - soft_assert:21 - ✓ PASSED: New window opened for Twitter
+2025-11-14 14:58:28,491 - INFO - close_popup_windows:163 - Closing popup 1/1: https://x.com/intent/tweet?url=https://recruiterflow.com/rfcareers/jobs/161&source=Twitter
+2025-11-14 14:58:28,767 - INFO - soft_assert:21 - ✓ PASSED: Browser closed successfully
+2025-11-14 14:58:28,768 - INFO - assert_all:41 - SUMMARY: 21/21 passed
+2025-11-14 14:58:28,768 - INFO - assert_all:46 - ✓ ALL ASSERTIONS PASSED!
+2025-11-14 14:58:28,768 - INFO - finalize_results:217 - 🎉 AUTOMATION COMPLETED SUCCESSFULLY!

@@ -1,0 +1,53 @@
+2025-11-10 10:49:54,367 - INFO - setup_logging:37 - Logging initialized. Log file: logs/careers_automation_20251110_104954.log
+2025-11-10 10:49:54,367 - INFO - <module>:44 - Setting up Chrome options
+2025-11-10 10:49:54,367 - INFO - <module>:47 - Chrome options configured: --start-maximized
+2025-11-10 10:49:54,368 - INFO - <module>:50 - Initializing ChromeDriver using webdriver_manager
+2025-11-10 10:49:54,368 - INFO - log:11 - ====== WebDriver manager ======
+2025-11-10 10:49:55,033 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-10 10:49:56,056 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-10 10:49:57,529 - INFO - log:11 - Driver [/Users/prasanaakumar/.wdm/drivers/chromedriver/mac64/142.0.7444.61/chromedriver-mac-arm64/chromedriver] found in cache
+2025-11-10 10:49:59,541 - INFO - <module>:54 - ChromeDriver initialized successfully
+2025-11-10 10:49:59,541 - INFO - <module>:61 - Navigating to: https://recruiterflow.com/rfcareers/jobs#menu
+2025-11-10 10:50:03,470 - INFO - <module>:64 - Successfully navigated to: https://recruiterflow.com/rfcareers/jobs#menu
+2025-11-10 10:50:03,478 - INFO - <module>:65 - Current page title: Careers at Recruiterflow
+2025-11-10 10:50:03,479 - INFO - <module>:71 - Starting job application process
+2025-11-10 10:50:03,479 - INFO - <module>:74 - Waiting for 'Apply for Job' button to be visible
+2025-11-10 10:50:06,500 - INFO - <module>:77 - Successfully clicked 'Apply for Job' button
+2025-11-10 10:50:06,500 - INFO - <module>:83 - Attempting to click LinkedIn icon
+2025-11-10 10:50:06,754 - INFO - <module>:88 - Successfully clicked LinkedIn icon - new window should open
+2025-11-10 10:50:06,754 - INFO - <module>:129 - Attempting to click Facebook icon
+2025-11-10 10:50:07,061 - INFO - <module>:134 - Successfully clicked Facebook icon - new window should open
+2025-11-10 10:50:07,061 - INFO - closeSmallWindow:97 - Starting window cleanup process
+2025-11-10 10:50:07,062 - INFO - closeSmallWindow:99 - Main window handle: 5E94074B8FC061DB49BFFC914B35F13B
+2025-11-10 10:50:07,067 - INFO - closeSmallWindow:102 - Found 2 popup windows to close
+2025-11-10 10:50:07,067 - INFO - closeSmallWindow:106 - Processing popup 1/2
+2025-11-10 10:50:08,759 - INFO - closeSmallWindow:109 - Social Media Popup URL: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%3A%2F%2Frecruiterflow.com%2Frfcareers%2Fjobs%2F149%26source%3DLinkedIn
+2025-11-10 10:50:12,566 - INFO - closeSmallWindow:112 - Successfully closed popup: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%3A%2F%2Frecruiterflow.com%2Frfcareers%2Fjobs%2F149%26source%3DLinkedIn
+2025-11-10 10:50:12,567 - INFO - closeSmallWindow:106 - Processing popup 2/2
+2025-11-10 10:50:12,576 - INFO - closeSmallWindow:109 - Social Media Popup URL: https://www.facebook.com/dialog/share?app_id=151156892228278&display=popup&href=https://recruiterflow.com/rfcareers/jobs/149&source=Facebook
+2025-11-10 10:50:14,635 - INFO - closeSmallWindow:112 - Successfully closed popup: https://www.facebook.com/dialog/share?app_id=151156892228278&display=popup&href=https://recruiterflow.com/rfcareers/jobs/149&source=Facebook
+2025-11-10 10:50:14,643 - INFO - closeSmallWindow:120 - Successfully switched back to main window
+2025-11-10 10:50:16,643 - INFO - <module>:143 - Attempting to click Twitter icon
+2025-11-10 10:50:16,928 - INFO - <module>:148 - Successfully clicked Twitter icon - new window should open
+2025-11-10 10:50:16,928 - INFO - closeSmallWindow:97 - Starting window cleanup process
+2025-11-10 10:50:16,930 - INFO - closeSmallWindow:99 - Main window handle: 5E94074B8FC061DB49BFFC914B35F13B
+2025-11-10 10:50:16,934 - INFO - closeSmallWindow:102 - Found 1 popup windows to close
+2025-11-10 10:50:16,934 - INFO - closeSmallWindow:106 - Processing popup 1/1
+2025-11-10 10:50:20,065 - INFO - closeSmallWindow:109 - Social Media Popup URL: https://x.com/intent/tweet?url=https://recruiterflow.com/rfcareers/jobs/149&source=Twitter
+2025-11-10 10:50:22,128 - INFO - closeSmallWindow:112 - Successfully closed popup: https://x.com/intent/tweet?url=https://recruiterflow.com/rfcareers/jobs/149&source=Twitter
+2025-11-10 10:50:22,140 - INFO - closeSmallWindow:120 - Successfully switched back to main window
+2025-11-10 10:50:24,146 - INFO - <module>:168 - Starting form filling process
+2025-11-10 10:50:24,146 - INFO - <module>:171 - Filling first name field
+2025-11-10 10:50:24,316 - INFO - <module>:177 - Successfully entered first name: John
+2025-11-10 10:50:24,316 - INFO - <module>:183 - Filling email field
+2025-11-10 10:50:24,400 - INFO - <module>:189 - Successfully entered email: John@gmail.com
+2025-11-10 10:50:24,400 - INFO - <module>:195 - Filling phone number field
+2025-11-10 10:50:24,461 - INFO - <module>:201 - Successfully entered phone number: 9888888884
+2025-11-10 10:50:24,461 - INFO - <module>:207 - Filling location/city field
+2025-11-10 10:50:24,530 - INFO - <module>:214 - Successfully entered location/city: 9888888884
+2025-11-10 10:50:24,530 - WARNING - <module>:215 - Location field is being filled with phone number - this might be incorrect
+2025-11-10 10:50:24,530 - INFO - <module>:220 - Form filling completed successfully
+2025-11-10 10:50:24,535 - INFO - <module>:221 - Waiting 10 seconds before proceeding...
+2025-11-10 10:50:34,540 - INFO - <module>:226 - Closing browser and cleaning up resources
+2025-11-10 10:50:34,700 - INFO - <module>:229 - Browser closed successfully
+2025-11-10 10:50:34,700 - INFO - <module>:230 - Automation script completed successfully

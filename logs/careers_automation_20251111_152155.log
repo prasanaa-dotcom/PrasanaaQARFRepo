@@ -1,0 +1,9 @@
+2025-11-11 15:21:55,796 - INFO - setup_logging:220 - Logging initialized. Log file: logs/careers_automation_20251111_152155.log
+2025-11-11 15:21:55,796 - INFO - initialize_driver:225 - Setting up Chrome options
+2025-11-11 15:21:55,796 - INFO - initialize_driver:228 - Chrome options configured: --start-maximized
+2025-11-11 15:21:55,796 - INFO - initialize_driver:230 - Initializing ChromeDriver using webdriver_manager
+2025-11-11 15:21:55,796 - INFO - log:11 - ====== WebDriver manager ======
+2025-11-11 15:21:56,768 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-11 15:21:56,890 - INFO - log:11 - Get LATEST chromedriver version for google-chrome
+2025-11-11 15:21:56,981 - INFO - log:11 - Driver [/Users/prasanaakumar/.wdm/drivers/chromedriver/mac64/142.0.7444.61/chromedriver-mac-arm64/chromedriver] found in cache
+2025-11-11 15:21:58,134 - INFO - cleanup:531 - Closing browser and cleaning up resources
